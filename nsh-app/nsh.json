@@ -1,0 +1,19 @@
+{
+  "name": "Anx Reader NSH",
+  "id": "io.anxreader.nsh",
+  "version": "0.1.0",
+  "build": 1,
+  "theme": "./theme.json",
+  "window": {
+    "title": "Anx Reader NSH",
+    "width": 1160,
+    "height": 780,
+    "minWidth": 380,
+    "minHeight": 560
+  },
+  "capabilities": {
+    "clipboard": true,
+    "picker": true,
+    "statusBar": true
+  }
+}

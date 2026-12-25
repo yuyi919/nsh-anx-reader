@@ -1,0 +1,6 @@
+{
+  "name": "Anx Reader NSH",
+  "description": "Cross-platform Anx Reader clone built with Native Shell (NSH) supporting EPUB/MOBI/AZW3, image-hide reflow, and block-level multi-select copy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

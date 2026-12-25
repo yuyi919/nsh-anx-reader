@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "preserve",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["./.nsh/types/globals"]
+  },
+  "include": ["./App.tsx", "./App.test.tsx", "./src/**/*.ts", "./src/**/*.tsx"]
+}
